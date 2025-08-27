@@ -1,0 +1,19 @@
+@relation sample_wekaa
+
+@attribute 'Employee ID' {E001,E002,E003,E004,E005,E006,E007,E008,E009,E010}
+@attribute Name {'Ananya Rao','Rakesh Nair','Priya Iyer','Rahul Verma','Sneha Kulkarni','Arjun Mehta','Divya Sharma','Karan Sethi','Meera Das','Amitabh Roy'}
+@attribute Department {HR,IT,Finance,Marketing}
+@attribute Role {Manager,Developer,Analyst,'QA Engineer','Marketing Exec',Recruiter,Accountant,'Data Scientist','Content Writer','DevOps Engineer'}
+@attribute Salary numeric
+
+@data
+E001,'Ananya Rao',HR,Manager,65000
+E002,'Rakesh Nair',IT,Developer,72000
+E003,'Priya Iyer',Finance,Analyst,68000
+E004,'Rahul Verma',IT,'QA Engineer',60000
+E005,'Sneha Kulkarni',Marketing,'Marketing Exec',58000
+E006,'Arjun Mehta',HR,Recruiter,55000
+E007,'Divya Sharma',Finance,Accountant,62000
+E008,'Karan Sethi',IT,'Data Scientist',80000
+E009,'Meera Das',Marketing,'Content Writer',53000
+E010,'Amitabh Roy',IT,'DevOps Engineer',75000
